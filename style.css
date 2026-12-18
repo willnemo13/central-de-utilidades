@@ -16,47 +16,98 @@ body {
 header {
     background-color: #0b5ed7;
     color: #ffffff;
-    text-align: center;
-    padding: 2rem 1rem;
+    padding: 1rem 1.5rem;
+}
+
+.topo-conteudo {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 header h1 {
-    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+}
+
+nav {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.link-nav {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.link-nav:hover {
+    background-color: rgba(255, 255, 255, 0.2);
 }
 
 main {
     flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
     padding: 2rem 1rem;
 }
 
+.escondido {
+    display: none;
+}
+
 .apresentacao {
-    background-color: #ffffff;
-    max-width: 600px;
-    padding: 2rem;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     text-align: center;
+    margin-bottom: 2rem;
 }
 
 .apresentacao h2 {
-    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: #0b5ed7;
+    margin-bottom: 0.5rem;
+}
+
+.grade-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.card h3 {
     color: #0b5ed7;
 }
 
-.apresentacao p {
-    margin-bottom: 1.5rem;
-    line-height: 1.6;
+.card p {
+    color: #475569;
+    line-height: 1.5;
 }
 
 button {
     background-color: #0b5ed7;
     color: #ffffff;
     border: none;
-    padding: 0.8rem 1.5rem;
-    font-size: 1rem;
+    padding: 0.75rem 1.2rem;
+    font-size: 0.95rem;
     border-radius: 6px;
     cursor: pointer;
 }
@@ -65,9 +116,151 @@ button:hover {
     background-color: #094db1;
 }
 
+.btn-voltar {
+    background-color: transparent;
+    color: #0b5ed7;
+    padding: 0.4rem 0;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.btn-voltar:hover {
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+.ferramenta-box {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.lado-form h2 {
+    color: #0b5ed7;
+    margin-bottom: 0.4rem;
+}
+
+.lado-form > p {
+    color: #475569;
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+label {
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+}
+
+input {
+    padding: 0.65rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.lado-resultado h3 {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 0.8rem 1rem;
+    border-radius: 8px 8px 0 0;
+}
+
+.caixa-resultado {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-top: none;
+    padding: 1.2rem;
+    border-radius: 0 0 8px 8px;
+    line-height: 1.8;
+}
+
+.destaque {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #0b5ed7;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #cbd5e1;
+}
+
+.mensagem-erro {
+    color: #dc2626;
+    font-size: 0.9rem;
+    font-weight: bold;
+    min-height: 1.2rem;
+}
+
+.area-lista {
+    margin: 1rem 0;
+    padding: 0.8rem;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+}
+
+.area-lista h4 {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+#lista-despesas {
+    list-style: none;
+}
+
+#lista-despesas li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 0.95rem;
+}
+
+#lista-despesas li:last-child {
+    border-bottom: none;
+}
+
+#lista-despesas li.vazio {
+    color: #64748b;
+    font-style: italic;
+}
+
+.btn-remover {
+    background-color: #dc2626;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+}
+
+.btn-remover:hover {
+    background-color: #b91c1c;
+}
+
 footer {
     text-align: center;
     padding: 1rem;
     background-color: #e2e8f0;
     font-size: 0.9rem;
+}
+
+/* Responsividade para celular e telas menores */
+@media (max-width: 768px) {
+    .grade-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ferramenta-box {
+        grid-template-columns: 1fr;
+    }
 }
